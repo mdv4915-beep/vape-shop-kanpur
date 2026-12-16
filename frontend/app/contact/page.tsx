@@ -103,15 +103,30 @@ export default function ContactPage() {
                   Fastest way to confirm stock, flavor availability, and 30–60 minute
                   rider dispatch in Kanpur.
                 </p>
-                <a
-                  href={directWhatsapp}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-3 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#800020] to-[#be123c] px-4 py-2 text-xs font-bold text-white hover:from-[#9f1239] hover:to-[#e11d48]"
-                >
-                  <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Chat on WhatsApp</span>
-                </a>
+                <div className="mt-3 flex flex-wrap items-center gap-2.5">
+                  <a
+                    href={directWhatsapp}
+                    data-whatsapp-link=""
+                    data-whatsapp-text="Hi Vape Shop Kanpur, I need help placing an order."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#800020] to-[#be123c] px-4 py-2 text-xs font-bold text-white hover:from-[#9f1239] hover:to-[#e11d48]"
+                  >
+                    <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>Chat on WhatsApp</span>
+                  </a>
+                  <a
+                    href="tel:"
+                    data-phone-link=""
+                    data-phone-text=""
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-rose-900/50 bg-[#0a0608] px-3.5 py-2 text-xs font-semibold text-zinc-200 hover:border-rose-700 hover:text-white"
+                  >
+                    Call Now
+                  </a>
+                </div>
+                <p className="mt-2.5 text-[11px] text-zinc-400">
+                  Direct Helpline: <span data-phone="" className="font-semibold text-zinc-200">Loading...</span>
+                </p>
               </div>
 
               <div className="rounded-2xl border border-rose-900/40 bg-[#120b0e] p-5">

@@ -88,6 +88,8 @@ export function Header() {
 
           <a
             href={whatsappUrl}
+            data-whatsapp-link=""
+            data-whatsapp-text="Hi Vape Shop Kanpur, I want to place an order for same-day delivery."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#800020] to-[#be123c] px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-rose-950/60 transition-all hover:from-[#9f1239] hover:to-[#e11d48] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-500"
@@ -125,6 +127,8 @@ export function Header() {
             ))}
             <a
               href={whatsappUrl}
+              data-whatsapp-link=""
+              data-whatsapp-text="Hi Vape Shop Kanpur, I want to place an order for same-day delivery."
               target="_blank"
               rel="noopener noreferrer"
               className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#800020] to-[#be123c] px-4 py-2.5 text-sm font-semibold text-white"

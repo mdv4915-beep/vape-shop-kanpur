@@ -10,11 +10,14 @@ export function ContactForm() {
   const [message, setMessage] = useState('');
   const [submittedUrl, setSubmittedUrl] = useState<string | null>(null);
 
+  const [submittedText, setSubmittedText] = useState<string>('');
+
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const composed = `Hi Vape Shop Kanpur, my name is ${name.trim() || 'Customer'} from ${area}, Kanpur. ${
       message.trim() || 'I would like to inquire about product availability and express delivery.'
     }`;
+    setSubmittedText(composed);
     setSubmittedUrl(buildWhatsAppLink(composed));
   };
 
@@ -102,6 +105,8 @@ export function ContactForm() {
             </p>
             <a
               href={submittedUrl}
+              data-whatsapp-link=""
+              data-whatsapp-text={submittedText}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-2 inline-flex items-center gap-1.5 rounded-lg bg-[#800020] px-3.5 py-1.5 font-bold text-white hover:bg-[#9f1239]"

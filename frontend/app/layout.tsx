@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import './globals.css';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { SiteEmbedSync } from '@/components/common/SiteEmbedSync';
 import { METADATA_BASE_URL, SITE_CONFIG, SITE_URL } from '@/config/seo';
 
 const canonicalUrl = SITE_URL ? `${SITE_URL}/` : '/';
@@ -37,6 +39,12 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
       <body className="min-h-full flex flex-col bg-[#060507] text-zinc-100 selection:bg-[#9f1239] selection:text-white">
         <JsonLd />
         {children}
+        <SiteEmbedSync />
+        <Script
+          src="https://analog-mediumvioletred-starling-21.hostingersite.com/embed.js"
+          data-site="vapeshopkanpur-mr"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

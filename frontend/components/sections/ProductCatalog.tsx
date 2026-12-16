@@ -218,6 +218,8 @@ export function ProductCatalog() {
                     href={buildWhatsAppLink(
                       `Hi Vape Shop Kanpur, I want to order ${product.name} (₹${product.priceInr.toLocaleString('en-IN')}) for same-day delivery.`
                     )}
+                    data-whatsapp-link=""
+                    data-whatsapp-text={`Hi Vape Shop Kanpur, I want to order ${product.name} (₹${product.priceInr.toLocaleString('en-IN')}) for same-day delivery.`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-2 sm:mt-2.5 inline-flex w-full items-center justify-center gap-1 sm:gap-1.5 rounded-lg bg-gradient-to-r from-[#800020] to-[#be123c] px-2 sm:px-3 py-1.5 sm:py-2 text-[11px] sm:text-xs font-bold text-white transition-all hover:from-[#9f1239] hover:to-[#e11d48]"

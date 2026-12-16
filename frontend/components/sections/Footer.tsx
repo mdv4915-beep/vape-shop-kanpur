@@ -71,15 +71,27 @@ export function Footer() {
               </div>
             </div>
 
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#800020] to-[#be123c] px-4 py-2.5 text-xs font-bold text-white hover:from-[#9f1239] hover:to-[#e11d48] transition-all"
-            >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
-              <span>Order / Support on WhatsApp</span>
-            </a>
+            <div className="mt-5 flex flex-wrap items-center gap-2.5">
+              <a
+                href={whatsappUrl}
+                data-whatsapp-link=""
+                data-whatsapp-text="Hi Vape Shop Kanpur, I would like to inquire about product availability and delivery."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#800020] to-[#be123c] px-4 py-2.5 text-xs font-bold text-white hover:from-[#9f1239] hover:to-[#e11d48] transition-all"
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <span>Order / Support on WhatsApp</span>
+              </a>
+              <a
+                href="tel:"
+                data-phone-link=""
+                data-phone-text=""
+                className="inline-flex items-center gap-1.5 rounded-xl border border-rose-900/50 bg-[#10090c] px-3.5 py-2.5 text-xs font-semibold text-zinc-200 hover:border-rose-700 hover:text-white transition-colors"
+              >
+                Call Now
+              </a>
+            </div>
           </div>
 
           {/* Col 2: Top Brands Kanpur */}

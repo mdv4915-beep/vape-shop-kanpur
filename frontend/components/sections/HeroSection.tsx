@@ -116,6 +116,8 @@ export function HeroSection() {
                 href={buildWhatsAppLink(
                   `Hi, please confirm express delivery availability to ${activeZone.name}, Kanpur.`
                 )}
+                data-whatsapp-link=""
+                data-whatsapp-text={`Hi, please confirm express delivery availability to ${activeZone.name}, Kanpur.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-lg bg-[#800020] hover:bg-[#9f1239] px-3 py-1 text-[11px] font-semibold text-white transition-colors"

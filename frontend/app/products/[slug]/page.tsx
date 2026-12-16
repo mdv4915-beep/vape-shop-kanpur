@@ -261,6 +261,8 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 <div className="mt-6 flex flex-wrap items-center gap-3">
                   <a
                     href={whatsappUrl}
+                    data-whatsapp-link=""
+                    data-whatsapp-text={`Hi Vape Shop Kanpur, I want to order ${product.name} (₹${product.priceInr.toLocaleString('en-IN')}) for express Kanpur delivery.`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#800020] to-[#be123c] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-rose-950/60 transition-all hover:from-[#9f1239] hover:to-[#e11d48]"

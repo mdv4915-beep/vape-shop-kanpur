@@ -163,6 +163,8 @@ export default function LocationsPage() {
                     href={buildWhatsAppLink(
                       `Hi Vape Shop Kanpur, I want express delivery to ${zone.name} (${zone.pincodes.join(', ')}).`
                     )}
+                    data-whatsapp-link=""
+                    data-whatsapp-text={`Hi Vape Shop Kanpur, I want express delivery to ${zone.name} (${zone.pincodes.join(', ')}).`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-lg bg-gradient-to-r from-[#800020] to-[#be123c] px-3 py-1.5 text-[11px] font-bold text-white hover:from-[#9f1239] hover:to-[#e11d48] transition-all"
