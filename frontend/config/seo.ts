@@ -28,21 +28,23 @@ export interface ReviewItem {
   dateLabel: string;
 }
 
-const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+const DEFAULT_PRODUCTION_URL = 'https://www.vapeshopkanpur.com';
+const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim() || DEFAULT_PRODUCTION_URL;
 
-function resolveSiteUrl(): string | null {
-  if (!rawSiteUrl) return null;
+function resolveSiteUrl(): string {
   try {
     const parsed = new URL(rawSiteUrl);
-    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return null;
+    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') {
+      return DEFAULT_PRODUCTION_URL;
+    }
     return parsed.origin;
   } catch {
-    return null;
+    return DEFAULT_PRODUCTION_URL;
   }
 }
 
 export const SITE_URL = resolveSiteUrl();
-export const METADATA_BASE_URL = SITE_URL ?? 'http://localhost:3000';
+export const METADATA_BASE_URL = SITE_URL;
 
 export const WHATSAPP_NUMBER =
   process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, '') || '919999999999';
