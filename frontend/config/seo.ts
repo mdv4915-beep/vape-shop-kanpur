@@ -1,4 +1,5 @@
 export interface NeighborhoodZone {
+  slug: string;
   name: string;
   eta: string;
   etaRange: string;
@@ -75,6 +76,7 @@ export const SITE_CONFIG = {
 
 export const KANPUR_ZONES: NeighborhoodZone[] = [
   {
+    slug: 'swaroop-nagar',
     name: 'Swaroop Nagar',
     eta: '25',
     etaRange: '25–35 Minutes',
@@ -85,6 +87,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Motijheel, Emerald Garden, Rave 3, Arya Nagar Border',
   },
   {
+    slug: 'civil-lines',
     name: 'Civil Lines',
     eta: '25',
     etaRange: '25–35 Minutes',
@@ -95,6 +98,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Green Park Stadium, Z Square Mall, Mall Road, VIP Road',
   },
   {
+    slug: 'kakadeo',
     name: 'Kakadeo',
     eta: '30',
     etaRange: '30–40 Minutes',
@@ -105,6 +109,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Kakadeo Main Road, Pandu Nagar, Sharda Nagar, Rawatpur',
   },
   {
+    slug: 'gumti-no-5',
     name: 'Gumti No. 5',
     eta: '30',
     etaRange: '30–40 Minutes',
@@ -115,6 +120,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Gumti Plaza, Kaushalpuri, Darshan Purwa, Ashok Nagar',
   },
   {
+    slug: 'tilak-nagar',
     name: 'Tilak Nagar',
     eta: '25',
     etaRange: '25–35 Minutes',
@@ -125,6 +131,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Tilak Nagar Park, Parwati Bagla Road, Khalasi Line',
   },
   {
+    slug: 'arya-nagar',
     name: 'Arya Nagar',
     eta: '25',
     etaRange: '25–35 Minutes',
@@ -135,6 +142,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Arya Nagar Chauraha, Benajhabar, Harsh Nagar',
   },
   {
+    slug: 'kidwai-nagar',
     name: 'Kidwai Nagar',
     eta: '35',
     etaRange: '35–45 Minutes',
@@ -145,6 +153,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Kidwai Nagar Market, Saket Nagar, Juhi Depot, Site No. 1',
   },
   {
+    slug: 'govind-nagar',
     name: 'Govind Nagar',
     eta: '35',
     etaRange: '35–45 Minutes',
@@ -155,6 +164,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Chawla Market, CTI Chauraha, Dada Nagar, Fazalganj',
   },
   {
+    slug: 'kalyanpur',
     name: 'Kalyanpur',
     eta: '40',
     etaRange: '40–55 Minutes',
@@ -165,6 +175,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'IIT Kanpur Gate, Indira Nagar, Awas Vikas 1, Panki Road',
   },
   {
+    slug: 'barra',
     name: 'Barra',
     eta: '45',
     etaRange: '40–55 Minutes',
@@ -175,6 +186,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Barra 2, Barra Bypass, Vishwa Bank, Karrahi Road',
   },
   {
+    slug: 'lal-bangla',
     name: 'Lal Bangla',
     eta: '40',
     etaRange: '35–50 Minutes',
@@ -185,6 +197,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Lal Bangla Market, Shyam Nagar, Jajmau, Cantt Area',
   },
   {
+    slug: 'mall-road',
     name: 'Mall Road',
     eta: '25',
     etaRange: '25–35 Minutes',
@@ -195,6 +208,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Naveen Market, Phool Bagh, Bada Chauraha, Meghdoot',
   },
   {
+    slug: 'shyam-nagar',
     name: 'Shyam Nagar',
     eta: '40',
     etaRange: '35–50 Minutes',
@@ -205,6 +219,7 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Shyam Nagar PAC Mode, Harijinder Nagar, Koyla Nagar',
   },
   {
+    slug: 'panki-ratanlal-nagar',
     name: 'Panki & Ratanlal Nagar',
     eta: '45',
     etaRange: '40–60 Minutes',
@@ -215,6 +230,10 @@ export const KANPUR_ZONES: NeighborhoodZone[] = [
     keyAreas: 'Ratanlal Nagar, Gujaini, Panki Mandir Road, Armapur',
   },
 ];
+
+export function getZoneBySlug(slug: string): NeighborhoodZone | undefined {
+  return KANPUR_ZONES.find((zone) => zone.slug === slug);
+}
 
 export const TOP_BRANDS: BrandItem[] = [
   { name: 'Elf Bar Disposable Vapes (BC5000, AF5000)', tagline: 'ELFBAR' },

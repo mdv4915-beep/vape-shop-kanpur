@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { CATALOG_PRODUCTS } from '@/config/catalog';
-import { METADATA_BASE_URL, SITE_URL } from '@/config/seo';
+import { KANPUR_ZONES, METADATA_BASE_URL, SITE_URL } from '@/config/seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL ?? METADATA_BASE_URL;
@@ -9,6 +9,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}/products/${product.slug}`,
     changeFrequency: 'weekly',
     priority: 0.8,
+  }));
+
+  const locationEntries: MetadataRoute.Sitemap = KANPUR_ZONES.map((zone) => ({
+    url: `${baseUrl}/locations/${zone.slug}`,
+    changeFrequency: 'weekly',
+    priority: 0.85,
   }));
 
   return [
@@ -32,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.7,
     },
+    ...locationEntries,
     ...productEntries,
   ];
 }

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { ArrowRight, CheckCircle2, Clock, MapPin, ShieldCheck, Sparkles, Truck } from 'lucide-react';
 import { buildWhatsAppLink, KANPUR_ZONES, SITE_CONFIG } from '@/config/seo';
 import { HeroBannerSlider } from '@/components/sections/HeroBannerSlider';
@@ -102,12 +103,15 @@ export function HeroSection() {
             </div>
 
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-lg border border-rose-900/50 bg-[#160b10] px-2.5 py-1 text-[11px] font-medium text-zinc-200">
+              <Link
+                href={`/locations/${activeZone.slug}`}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-rose-900/50 bg-[#160b10] px-2.5 py-1 text-[11px] font-medium text-zinc-200 hover:border-rose-600 hover:text-white transition-colors"
+              >
                 <ShieldCheck className="h-3 w-3 text-rose-400" aria-hidden="true" />
                 <span>
                   {activeZone.name}: <strong className="text-rose-300">~{activeZone.eta}m</strong>
                 </span>
-              </span>
+              </Link>
               <a
                 href={buildWhatsAppLink(
                   `Hi, please confirm express delivery availability to ${activeZone.name}, Kanpur.`

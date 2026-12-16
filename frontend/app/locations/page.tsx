@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import type { BreadcrumbList, Graph, WebPage } from 'schema-dts';
-import { Clock, MapPin, MessageCircle, ShieldCheck } from 'lucide-react';
+import { ArrowUpRight, Clock, MapPin, MessageCircle } from 'lucide-react';
 import { Header } from '@/components/sections/Header';
 import { Footer } from '@/components/sections/Footer';
 import {
@@ -102,7 +103,12 @@ export default function LocationsPage() {
               >
                 <div>
                   <div className="flex items-start justify-between gap-2">
-                    <h2 className="text-base font-extrabold text-white">{zone.name}</h2>
+                    <Link
+                      href={`/locations/${zone.slug}`}
+                      className="text-base font-extrabold text-white hover:text-rose-300 transition-colors"
+                    >
+                      {zone.name}
+                    </Link>
                     <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-rose-800/60 bg-[#1e0a12] px-2.5 py-0.5 text-[11px] font-semibold text-rose-300">
                       <Clock className="h-3 w-3 text-rose-400" aria-hidden="true" />
                       <span>{zone.etaRange}</span>
@@ -144,12 +150,15 @@ export default function LocationsPage() {
                   </div>
                 </div>
 
-                {/* WhatsApp Dispatch CTA */}
+                {/* Area Page Link & WhatsApp Dispatch CTA */}
                 <div className="mt-4 pt-3 border-t border-rose-950/70 flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1 text-[11px] text-zinc-400">
-                    <ShieldCheck className="h-3.5 w-3.5 text-rose-400" aria-hidden="true" />
-                    Discreet Delivery
-                  </span>
+                  <Link
+                    href={`/locations/${zone.slug}`}
+                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-rose-400 hover:text-rose-300"
+                  >
+                    <span>View Hub Details</span>
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </Link>
                   <a
                     href={buildWhatsAppLink(
                       `Hi Vape Shop Kanpur, I want express delivery to ${zone.name} (${zone.pincodes.join(', ')}).`
