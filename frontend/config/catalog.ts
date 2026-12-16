@@ -1,6 +1,7 @@
 export type ProductCategory =
   | 'Disposable Vapes'
   | 'IQOS Heated Kits'
+  | 'IQOS TEREA Sticks'
   | 'Refillable & Combo Kits';
 
 export interface ProductItem {
@@ -10,6 +11,7 @@ export interface ProductItem {
   brand: 'IGET' | 'ELFBAR' | 'IQOS' | 'PRO TUBE' | 'VGOD';
   category: ProductCategory;
   priceInr: number;
+  mrpInr?: number;
   image: string;
   imageAlt: string;
   seoTitle: string;
@@ -24,6 +26,7 @@ export interface ProductItem {
 export const PRODUCT_CATEGORIES: ProductCategory[] = [
   'Disposable Vapes',
   'IQOS Heated Kits',
+  'IQOS TEREA Sticks',
   'Refillable & Combo Kits',
 ];
 
@@ -523,6 +526,240 @@ export const CATALOG_PRODUCTS: ProductItem[] = [
       '30–60 min doorstep delivery across Kanpur',
     ],
     badgeText: 'Combo Kit',
+  },
+  {
+    id: '53',
+    slug: 'iqos-terea-amber',
+    name: 'IQOS TEREA – Amber',
+    brand: 'IQOS',
+    category: 'IQOS TEREA Sticks',
+    priceInr: 5000,
+    mrpInr: 5500,
+    image: '/vape tera product/IQOS TEREA – Amber.webp',
+    imageAlt:
+      'IQOS TEREA Amber Smartcore tobacco sticks carton for IQOS ILUMA in Kanpur',
+    seoTitle: 'IQOS TEREA Amber Sticks in Kanpur | ₹5,000',
+    seoDescription:
+      'Buy 100% authentic IQOS TEREA Amber Smartcore sticks in Kanpur for ₹5,000 (MRP ₹5,500). Rich toasted tobacco blend with 30–60 min discreet delivery.',
+    specs: 'Smartcore Induction Sticks • Roasted Tobacco • For IQOS ILUMA',
+    flavorNote: 'Rounded Toasted Tobacco with Woody & Nutty Notes',
+    description:
+      'IQOS TEREA Amber delivers a balanced, roasted tobacco blend with subtle woody and nutty undertones, engineered exclusively for bladeless IQOS ILUMA Smartcore Induction devices. Sealed authentic stock with fast Kanpur delivery.',
+    highlights: [
+      '100% original sealed IQOS TEREA Amber carton',
+      'Compatible with IQOS ILUMA, ILUMA i Prime & ILUMA i One',
+      'Zero ash, zero cleaning bladeless induction sticks',
+      '30–60 min discreet doorstep delivery across Kanpur',
+    ],
+    badgeText: 'Save ₹500',
+  },
+  {
+    id: '54',
+    slug: 'iqos-terea-bronze',
+    name: 'IQOS TEREA – Bronze',
+    brand: 'IQOS',
+    category: 'IQOS TEREA Sticks',
+    priceInr: 5000,
+    mrpInr: 5500,
+    image: '/vape tera product/IQOS TEREA – Bronze.webp',
+    imageAlt:
+      'IQOS TEREA Bronze Smartcore tobacco sticks with cocoa notes in Kanpur',
+    seoTitle: 'IQOS TEREA Bronze Sticks in Kanpur | ₹5,000',
+    seoDescription:
+      'Order genuine IQOS TEREA Bronze sticks in Kanpur at ₹5,000 (MRP ₹5,500). Deep warm tobacco with cocoa & dried fruit aroma, 30–60 min delivery.',
+    specs: 'Smartcore Induction Sticks • Rich Warm Blend • For IQOS ILUMA',
+    flavorNote: 'Warm Mellow Tobacco with Cocoa & Dried Fruit Aroma',
+    description:
+      'IQOS TEREA Bronze pairs a deep, warm tobacco body with delicate cocoa and dried fruit notes for a smooth, full-flavored IQOS ILUMA session. Dispatched same-day in plain tamper-evident packaging.',
+    highlights: [
+      'Authentic IQOS TEREA Bronze sealed retail pack',
+      'Rich warm tobacco with cocoa & dried fruit finish',
+      'Designed exclusively for IQOS ILUMA series devices',
+      'Fast 30–60 min express delivery in Kanpur',
+    ],
+    badgeText: 'Save ₹500',
+  },
+  {
+    id: '55',
+    slug: 'iqos-terea-purple-wave',
+    name: 'IQOS TEREA – Purple Wave',
+    brand: 'IQOS',
+    category: 'IQOS TEREA Sticks',
+    priceInr: 5000,
+    mrpInr: 5500,
+    image: '/vape tera product/IQOS TEREA – Purple Wave.webp',
+    imageAlt:
+      'IQOS TEREA Purple Wave dark berry menthol sticks for IQOS ILUMA in Kanpur',
+    seoTitle: 'IQOS TEREA Purple Wave Sticks in Kanpur | ₹5,000',
+    seoDescription:
+      'Shop 100% original IQOS TEREA Purple Wave in Kanpur for ₹5,000 (MRP ₹5,500). Crisp menthol & dark forest berry aroma with same-day delivery.',
+    specs: 'Smartcore Induction Sticks • Berry Menthol • For IQOS ILUMA',
+    flavorNote: 'Crisp Menthol Cooling with Dark Forest Berry Aroma',
+    description:
+      'IQOS TEREA Purple Wave blends crisp menthol cooling with rich dark forest berry notes and a balanced tobacco base for IQOS ILUMA users. Verified original stock ready for rapid Kanpur dispatch.',
+    highlights: [
+      'Sealed authentic IQOS TEREA Purple Wave carton',
+      'Refreshing menthol paired with dark berry aroma',
+      'Clean induction heating with zero residue',
+      'Discreet same-day delivery across Kanpur neighborhoods',
+    ],
+    badgeText: 'Save ₹500',
+  },
+  {
+    id: '56',
+    slug: 'iqos-terea-silver',
+    name: 'IQOS TEREA – Silver',
+    brand: 'IQOS',
+    category: 'IQOS TEREA Sticks',
+    priceInr: 5000,
+    mrpInr: 5500,
+    image: '/vape tera product/IQOS TEREA – Silver.webp',
+    imageAlt:
+      'IQOS TEREA Silver smooth light toasted tobacco sticks for IQOS ILUMA in Kanpur',
+    seoTitle: 'IQOS TEREA Silver Sticks in Kanpur | ₹5,000',
+    seoDescription:
+      'Buy genuine IQOS TEREA Silver sticks in Kanpur for ₹5,000 (MRP ₹5,500). Smooth refined light tobacco blend with 30–60 min discreet delivery.',
+    specs: 'Smartcore Induction Sticks • Smooth & Refined • For IQOS ILUMA',
+    flavorNote: 'Light Toasted Tobacco with Subtle Spicy & Herbal Notes',
+    description:
+      'IQOS TEREA Silver offers a refined, lighter toasted tobacco profile with gentle herbal and spicy accents—ideal for smooth everyday IQOS ILUMA sessions in Kanpur.',
+    highlights: [
+      '100% authentic IQOS TEREA Silver sealed pack',
+      'Smooth, lighter-bodied toasted tobacco blend',
+      'Built for IQOS ILUMA Smartcore Induction devices',
+      '30–60 min express rider delivery in Kanpur',
+    ],
+    badgeText: 'Save ₹500',
+  },
+  {
+    id: '57',
+    slug: 'iqos-terea-turquoise',
+    name: 'IQOS TEREA – Turquoise',
+    brand: 'IQOS',
+    category: 'IQOS TEREA Sticks',
+    priceInr: 5000,
+    mrpInr: 5500,
+    image: '/vape tera product/IQOS TEREA – Turquoise.webp',
+    imageAlt:
+      'IQOS TEREA Turquoise crisp menthol tobacco sticks for IQOS ILUMA in Kanpur',
+    seoTitle: 'IQOS TEREA Turquoise Sticks in Kanpur | ₹5,000',
+    seoDescription:
+      'Order authentic IQOS TEREA Turquoise in Kanpur at ₹5,000 (MRP ₹5,500). Crisp menthol cooling & lightly toasted tobacco with fast Kanpur delivery.',
+    specs: 'Smartcore Induction Sticks • Crisp Menthol • For IQOS ILUMA',
+    flavorNote: 'Lightly Toasted Tobacco with Crisp Menthol & Zesty Spice',
+    description:
+      'IQOS TEREA Turquoise combines lightly toasted tobacco with crisp, cooling menthol and subtle zesty spice notes. Sealed genuine stock delivered discreetly across Kanpur.',
+    highlights: [
+      'Genuine IQOS TEREA Turquoise carton',
+      'Balanced menthol chill over light toasted tobacco',
+      'Compatible with all IQOS ILUMA & ILUMA i kits',
+      'Same-day Kanpur dispatch in plain packaging',
+    ],
+    badgeText: 'Save ₹500',
+  },
+  {
+    id: '58',
+    slug: 'iqos-terea-sun-pearl',
+    name: 'IQOS TEREA – Sun Pearl',
+    brand: 'IQOS',
+    category: 'IQOS TEREA Sticks',
+    priceInr: 5000,
+    mrpInr: 5500,
+    image: '/vape tera product/IQOS TEREA – Sun Pearl.webp',
+    imageAlt:
+      'IQOS TEREA Sun Pearl click capsule watermelon mint sticks for IQOS ILUMA in Kanpur',
+    seoTitle: 'IQOS TEREA Sun Pearl Sticks in Kanpur | ₹5,000',
+    seoDescription:
+      'Shop 100% original IQOS TEREA Sun Pearl in Kanpur for ₹5,000 (MRP ₹5,500). Click-capsule watermelon mint & smooth tobacco with fast delivery.',
+    specs: 'Smartcore Induction • Click Capsule • For IQOS ILUMA',
+    flavorNote: 'Smooth Tobacco Transforming into Exotic Watermelon Mint',
+    description:
+      'IQOS TEREA Sun Pearl features an innovative flavor-click capsule inside the stick—enjoy classic smooth toasted tobacco or click the pearl for a refreshing burst of exotic watermelon mint.',
+    highlights: [
+      'Authentic IQOS TEREA Sun Pearl click-capsule edition',
+      'Dual experience: toasted tobacco or watermelon mint chill',
+      'Exclusively for IQOS ILUMA Smartcore Induction',
+      '30–60 min discreet doorstep delivery in Kanpur',
+    ],
+    badgeText: 'Save ₹500',
+  },
+  {
+    id: '59',
+    slug: 'iqos-terea-yellow',
+    name: 'IQOS TEREA – Yellow',
+    brand: 'IQOS',
+    category: 'IQOS TEREA Sticks',
+    priceInr: 5000,
+    mrpInr: 5500,
+    image: '/vape tera product/IQOS TEREA – Yellow.webp',
+    imageAlt:
+      'IQOS TEREA Yellow mellow citrus tobacco sticks for IQOS ILUMA in Kanpur',
+    seoTitle: 'IQOS TEREA Yellow Sticks in Kanpur | ₹5,000',
+    seoDescription:
+      'Buy genuine IQOS TEREA Yellow sticks in Kanpur for ₹5,000 (MRP ₹5,500). Mellow toasted tobacco with zesty citrus notes & same-day delivery.',
+    specs: 'Smartcore Induction Sticks • Mellow Citrus • For IQOS ILUMA',
+    flavorNote: 'Mellow Toasted Tobacco with Delicate Zesty Citrus Aroma',
+    description:
+      'IQOS TEREA Yellow offers a mellow, aromatic toasted tobacco blend brightened by subtle zesty citrus notes. Sealed authentic stock ready for fast Kanpur doorstep delivery.',
+    highlights: [
+      '100% original IQOS TEREA Yellow retail pack',
+      'Mellow tobacco body with light citrus brightness',
+      'Zero ash & zero blade cleaning on IQOS ILUMA',
+      'Fast discreet delivery across Kanpur neighborhoods',
+    ],
+    badgeText: 'Save ₹500',
+  },
+  {
+    id: '60',
+    slug: 'iqos-terea-zing-wave',
+    name: 'IQOS TEREA – Zing Wave',
+    brand: 'IQOS',
+    category: 'IQOS TEREA Sticks',
+    priceInr: 5000,
+    mrpInr: 5500,
+    image: '/vape tera product/IQOS TEREA – Zing Wave.webp',
+    imageAlt:
+      'IQOS TEREA Zing Wave citrus ginger menthol sticks for IQOS ILUMA in Kanpur',
+    seoTitle: 'IQOS TEREA Zing Wave Sticks in Kanpur | ₹5,000',
+    seoDescription:
+      'Order authentic IQOS TEREA Zing Wave in Kanpur at ₹5,000 (MRP ₹5,500). Crisp menthol with zesty citrus & ginger notes, 30–60 min delivery.',
+    specs: 'Smartcore Induction Sticks • Citrus Menthol • For IQOS ILUMA',
+    flavorNote: 'Crisp Menthol with Zesty Citrus & Ginger Notes',
+    description:
+      'IQOS TEREA Zing Wave brings an invigorating twist of zesty citrus and crisp ginger notes layered over cool menthol and smooth tobacco for IQOS ILUMA devices.',
+    highlights: [
+      'Original sealed IQOS TEREA Zing Wave carton',
+      'Refreshing citrus-ginger cooling profile',
+      'Compatible with IQOS ILUMA & ILUMA i series',
+      'Same-day discreet express delivery in Kanpur',
+    ],
+    badgeText: 'Save ₹500',
+  },
+  {
+    id: '61',
+    slug: 'iqos-terea-summer-wave',
+    name: 'IQOS TEREA – Summer Wave',
+    brand: 'IQOS',
+    category: 'IQOS TEREA Sticks',
+    priceInr: 5000,
+    mrpInr: 5500,
+    image: '/vape tera product/IQOS TEREA – Summer Wave.webp',
+    imageAlt:
+      'IQOS TEREA Summer Wave peach menthol tobacco sticks for IQOS ILUMA in Kanpur',
+    seoTitle: 'IQOS TEREA Summer Wave Sticks in Kanpur | ₹5,000',
+    seoDescription:
+      'Shop 100% genuine IQOS TEREA Summer Wave in Kanpur for ₹5,000 (MRP ₹5,500). Crisp menthol & juicy summer peach aroma with fast delivery.',
+    specs: 'Smartcore Induction Sticks • Peach Menthol • For IQOS ILUMA',
+    flavorNote: 'Crisp Menthol with Juicy Summer Peach Aroma',
+    description:
+      'IQOS TEREA Summer Wave pairs crisp, cooling menthol with bright summer peach aroma and a smooth toasted tobacco base, built exclusively for IQOS ILUMA Smartcore Induction.',
+    highlights: [
+      '100% authentic IQOS TEREA Summer Wave sealed pack',
+      'Refreshing summer peach & cooling menthol blend',
+      'Bladeless induction heating with zero cleanup',
+      '30–60 min doorstep delivery across Kanpur',
+    ],
+    badgeText: 'Save ₹500',
   },
 ];
 

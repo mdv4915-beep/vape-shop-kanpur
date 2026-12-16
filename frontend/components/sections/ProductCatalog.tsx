@@ -195,9 +195,16 @@ export function ProductCatalog() {
                 {/* Price & Actions */}
                 <div className="mt-2.5 sm:mt-3 border-t border-rose-950/70 pt-2.5 sm:pt-3">
                   <div className="flex items-center justify-between">
-                    <span className="text-sm sm:text-base font-extrabold text-white">
-                      ₹{product.priceInr.toLocaleString('en-IN')}
-                    </span>
+                    <div className="flex items-baseline gap-1.5">
+                      <span className="text-sm sm:text-base font-extrabold text-white">
+                        ₹{product.priceInr.toLocaleString('en-IN')}
+                      </span>
+                      {product.mrpInr && (
+                        <span className="text-[10px] sm:text-xs text-zinc-500 line-through">
+                          ₹{product.mrpInr.toLocaleString('en-IN')}
+                        </span>
+                      )}
+                    </div>
                     <Link
                       href={`/products/${product.slug}`}
                       className="inline-flex items-center gap-0.5 text-[10px] sm:text-[11px] font-semibold text-rose-400 hover:text-rose-300"

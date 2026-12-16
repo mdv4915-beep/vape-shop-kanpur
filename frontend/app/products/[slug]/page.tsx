@@ -223,10 +223,15 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   {product.specs}
                 </p>
 
-                <div className="mt-4 flex items-baseline gap-3">
+                <div className="mt-4 flex flex-wrap items-baseline gap-3">
                   <span className="text-3xl font-extrabold text-white">
                     ₹{product.priceInr.toLocaleString('en-IN')}
                   </span>
+                  {product.mrpInr && (
+                    <span className="text-base text-zinc-500 line-through">
+                      ₹{product.mrpInr.toLocaleString('en-IN')}
+                    </span>
+                  )}
                   <span className="text-xs text-zinc-400">
                     Inclusive of discreet Kanpur express dispatch
                   </span>
